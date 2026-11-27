@@ -32,3 +32,11 @@ Descargo e instalo la nueva vercion
 
 
 Con la ultima version de node.js instalada ya no hubo  
+
+
+
+Si se quiere aprender a como trabajar con MySQL ,para la pagina web se puede apoyar en este curso de youtube, muy bueno creo
+
+https://www.youtube.com/watch?v=p3Eq84HmBPg
+
+

@@ -1,5 +1,5 @@
 {
-  "name": "sistemas-integrales-tehuacan2",
+  "name": "sistemas-integrales-tehuacan3",
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
@@ -7,10 +7,10 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:Sistemas-Integrales-tehuacan2": "node dist/Sistemas-Integrales-tehuacan2/server/server.mjs"
+    "serve:ssr:Sistemas-Integrales-tehuacan3": "node dist/Sistemas-Integrales-tehuacan3/server/server.mjs"
   },
   "private": true,
-  "packageManager": "npm@11.20.0",
+  "packageManager": "npm@12.2.3",
   "dependencies": {
     "@angular/common": "^21.2.0",
     "@angular/compiler": "^21.2.0",

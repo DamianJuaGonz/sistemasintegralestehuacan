@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "Sistemas-Integrales-tehuacan2": {
+    "Sistemas-Integrales-tehuacan3": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -64,10 +64,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "Sistemas-Integrales-tehuacan2:build:production"
+              "buildTarget": "Sistemas-Integrales-tehuacan3:build:production"
             },
             "development": {
-              "buildTarget": "Sistemas-Integrales-tehuacan2:build:development"
+              "buildTarget": "Sistemas-Integrales-tehuacan3:build:development"
             }
           },
           "defaultConfiguration": "development"
