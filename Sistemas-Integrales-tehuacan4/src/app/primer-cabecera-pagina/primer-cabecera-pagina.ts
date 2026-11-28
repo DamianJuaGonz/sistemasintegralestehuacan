@@ -12,11 +12,24 @@ import { FormsModule } from '@angular/forms';
 })
 export class PrimerCabeceraPagina {
   menuItems = [
-    { title: 'Clientes', path: '/' },
-    { title: 'Nosotros', path: '/nosotros' },
-    { title: 'Requisitos', path: '/requisitos' },
-    { title: 'Únete', path: '/unete' }
+    { title: 'Sistemas integrales', path: '/' },
+    { title: 'instalaciones', path: '/' ,
+        children: [
+      { title: 'camara de seguridad', path: '/videovigilancia' },
+      { title: 'videoporteros', path: '/control-acceso' },
+      { title: 'cable estructurado', path: '/redes' }
+    ],
+    },
+    { title: 'Alarma', path: '/' ,  children: [
+      { title: 'cercos electricos', path: '/videovigilancia' },
+      
+    ],},
+    { title: 'Productos', path: '/unete', 
+        
+    }
   ];
+
+    
 
   searchTerm: string = '';
   showSuggestions: boolean = false;

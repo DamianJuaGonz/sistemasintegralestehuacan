@@ -3,18 +3,18 @@ import { RouterOutlet } from '@angular/router';
 import { PrimerPiePagina } from './primer-pie-pagina/primer-pie-pagina';
 import { PrimerSpseudoPieMapaPAGINA } from './primer-spseudo-pie-mapa-pagina/primer-spseudo-pie-mapa-pagina';
 import { PrimerCabeceraPagina } from './primer-cabecera-pagina/primer-cabecera-pagina';
-
+import { OnInit, OnDestroy } from '@angular/core';
+import { WhatsappButton } from './whatsapp-button/whatsapp-button';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,PrimerPiePagina,PrimerSpseudoPieMapaPAGINA,PrimerCabeceraPagina],
+  imports: [RouterOutlet,PrimerPiePagina,PrimerSpseudoPieMapaPAGINA,PrimerCabeceraPagina,WhatsappButton ],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App
-/* {
-  protected readonly title = signal('Sistemas-Integrales-tehuacan4');
-}*/
-{
+export class App {
+
+
+  /////////////////////////7
   title = 'landingpage';
   algo="Oportunidades y beneficios";
   algo2="";
